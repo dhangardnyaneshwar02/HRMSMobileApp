@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../core/Theme/app_colors.dart';
 import '../../core/Utils/services/token_storage.dart';
+import '../Asset/asset_screen.dart';
 import '../Holiday/holiday_screen.dart';
 import '../Reuse_Widgets/home_screen_constent.dart';
 import '../Reuse_Widgets/header_bg.dart';
@@ -71,6 +72,21 @@ class MenuScreen extends StatelessWidget {
     }
 
     menuItems.addAll([
+      _MenuItem(
+        title: 'Assets',
+        subtitle: 'View and manage company assets',
+        icon: Icons.inventory_2_outlined,
+        color: const Color(0xFFE3F2FD),
+        iconColor: const Color(0xFF1565C0),
+        onTap: () {
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (_) => const AssetScreen(),
+            ),
+          );
+        },
+      ),
       _MenuItem(
         title: 'Task',
         subtitle: 'Check in, notification & task',

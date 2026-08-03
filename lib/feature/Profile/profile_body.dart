@@ -82,7 +82,7 @@ class _ProfileBodyState extends State<ProfileBody> {
                       value: profile?.address ?? '--',
                     ),
                     ProfileInfoItem(
-                      icon: FontAwesomeIcons.addressCard,
+                      icon: Icons.badge,
                       label: 'Reporting Manager',
                       value: profile?.reportingManager ?? '--',
                     ),

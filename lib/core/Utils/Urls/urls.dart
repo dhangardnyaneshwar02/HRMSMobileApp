@@ -1,4 +1,4 @@
-class BaseUrls {
+  class BaseUrls {
 
    static const String base = "http://103.123.74.160:81"; //development
 
@@ -13,12 +13,22 @@ class BaseUrls {
   static const String refreshToken = "$base/api/Auth/refresh-token";
 
 
-  static const String forgotPassword = "$base/api/Auth/forgot-password";
+     static const String forgotPassword = "$base/api/Auth/forgot-password";
      static const String moduleAccess = "$base/api/mobile/module-access";
 
 
 
-     // ATTENDANCE
+     //  ASSETS
+   static const String assetsList = "$base/api/asset/list";
+   static const String assetHandOverList = "$base/api/assethandover/list";
+   static const String assetHandOver = "$base/api/assethandover";
+   static String assetHandOverEdit(int id) => "$base/api/assethandover/$id";
+   static String assetEdit(int id) => "$base/api/asset/$id";
+   static const String assetsAad = "$base/api/asset/Add-Asset";
+   static const String assetLookups = "$base/api/asset/lookups";
+   static String assetScan(int id) => "$base/api/scanner/asset/$id";
+
+   // ATTENDANCE
   static const String punchIn = "$base/attendance/punch-in";
   static const String punchOut = "$base/attendance/punch-out";
   static const String attendanceCalendar =

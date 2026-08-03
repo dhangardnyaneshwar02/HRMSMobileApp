@@ -1,15 +1,13 @@
 import 'package:flutter/material.dart';
-// import 'package:firebase_core/firebase_core.dart';
+import 'package:get/get.dart';
 import 'package:provider/provider.dart';
 import 'package:overlay_support/overlay_support.dart';
 import 'package:flutter_background_geolocation/flutter_background_geolocation.dart' as bg;
-
+import 'core/Routes/app_routes.dart';
 import 'core/Theme/app_colors.dart';
 import 'core/Utils/services/ navigation_service.dart';
-// import 'firebase_options.dart';
 import 'feature/Profile/controller/profile_controller.dart';
 import 'feature/Splash/splash_screen.dart';
-import 'feature/Login/login_screen.dart';
 import 'core/Utils/services/Attendance service/attendance_service.dart';
 import 'core/Utils/services/connectivity_service.dart';
 import 'feature/Tenant/controller/tenant_controller.dart';
@@ -119,7 +117,7 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return GetMaterialApp(
       title: 'ATROZ HRM',
       navigatorKey: NavigationService.navigatorKey,
       debugShowCheckedModeBanner: false,
@@ -128,10 +126,9 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
         scaffoldBackgroundColor: AppColors.background,
       ),
       home: const SplashScreen(),
-      routes: {
-        '/login': (context) => const LoginScreen(),
-      },
+      routes: Map.fromEntries(
+        AppRoutes.routes.entries.where((e) => e.key != AppRoutes.login),
+      ),
     );
   }
 }
-

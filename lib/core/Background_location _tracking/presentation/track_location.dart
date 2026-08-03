@@ -1,13 +1,9 @@
 import 'dart:async';
-import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-
 import '../providers/location_provider.dart';
 import '../widgets/location_card.dart';
 import '../services/location_service.dart';
-import '../models/location_model.dart';
 
 class LocationTracker extends StatefulWidget {
   const LocationTracker({super.key});

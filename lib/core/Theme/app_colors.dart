@@ -82,4 +82,6 @@ class AppColors {
   static const Color statusRejectedBorder = Color(0xFFEF9A9A);
   static const Color statusRejectedText = Color(0xFFC62828);
 
+  static Color get primary => primaryBlue;
+
 }
