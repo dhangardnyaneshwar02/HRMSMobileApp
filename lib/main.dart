@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:overlay_support/overlay_support.dart';
 import 'package:flutter_background_geolocation/flutter_background_geolocation.dart' as bg;
-
 import 'core/Theme/app_colors.dart';
 import 'core/Utils/services/ navigation_service.dart';
 // import 'firebase_options.dart';

@@ -1,9 +1,9 @@
 class BaseUrls {
 
-   static const String base = "http://20.44.57.126:82"; //development
+    static const String base = "http://20.44.57.126:82"; //development
 
 
-    //  static const String base = "http://103.123.74.159:5005"; //production
+    // static const String base = "http://103.123.74.159:5005"; //production
 
   // AUTH
   static const String loginWithEmail = "$base/api/Auth/login-email";
