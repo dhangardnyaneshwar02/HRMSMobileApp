@@ -11,8 +11,6 @@ class BaseUrls {
   static const String logout = "$base/api/Auth/logout";
 
   static const String refreshToken = "$base/api/Auth/refresh-token";
-
-
   static const String forgotPassword = "$base/api/Auth/forgot-password";
      static const String moduleAccess = "$base/api/mobile/module-access";
 
@@ -79,9 +77,6 @@ static const String leaveHistory = "$base/api/Leave/history";
   static const String rejectAlert = "$base/api/Alert/reject-request";
   static const String markReadAlert = "$base/api/Alert/mark-read";
   static const String templates = "$base/api/templates";
-
-
-
   //menu
   static const String alertCount = "$base/api/Alert/user/count";
 
