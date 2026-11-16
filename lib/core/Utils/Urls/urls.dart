@@ -1,6 +1,6 @@
 class BaseUrls {
 
-    static const String base = "http://20.44.57.126:82"; //development
+    static const String base = "http://103.123.74.159:97"; //development
 
 
     // static const String base = "http://103.123.74.159:5005"; //production
@@ -14,7 +14,7 @@ class BaseUrls {
 
 
   static const String forgotPassword = "$base/api/Auth/forgot-password";
-     static const String moduleAccess = "$base/api/mobile/module-access";
+  static const String moduleAccess = "$base/api/mobile/module-access";
 
 
 
